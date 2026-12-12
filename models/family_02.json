@@ -1,0 +1,80 @@
+{
+  "parameters": {
+    "family": 2,
+    "cells": [
+      [
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "width": 38,
+    "length": 64,
+    "thickness": 5,
+    "head_depth": 16,
+    "grip": 3,
+    "reinforcement": 0.6,
+    "wall": 1.6,
+    "minimum_feature": 1.2,
+    "edge_radius": 1.0,
+    "efficient": true,
+    "dot_spacing_x": 2.5,
+    "dot_spacing_y": 2.5,
+    "cell_pitch": 6.5,
+    "dot_diameter": 1.5,
+    "relief_settings": [
+      0.5,
+      0.65,
+      0.8
+    ],
+    "relief_index": 1,
+    "finishing_compensation": 0.15,
+    "dot_curvature": 0.65,
+    "character_rotation": 0,
+    "guard_clearance": 2.5,
+    "guard_height": 0.3,
+    "orientation": "face_up",
+    "resolution": 48
+  },
+  "expected_dot_count": 5,
+  "dot_apices_design_mm": [
+    [
+      -7.75,
+      26.5,
+      5.8
+    ],
+    [
+      -1.25,
+      26.5,
+      5.8
+    ],
+    [
+      -1.25,
+      24.0,
+      5.8
+    ],
+    [
+      5.25,
+      26.5,
+      5.8
+    ],
+    [
+      7.75,
+      26.5,
+      5.8
+    ]
+  ],
+  "units": "mm",
+  "generation_method": "OpenSCAD reference with affine dot-relief mapping and rigid print orientation",
+  "stl_format": "ASCII, full-precision coordinates",
+  "reconstruction": true,
+  "physical_validation": true,
+  "support_review_required": true,
+  "material_note": "Compliance and fatigue require material-specific physical testing; rigid filament is not a substitute for a flexible material."
+}

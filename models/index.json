@@ -1,0 +1,60 @@
+{
+  "units": "mm",
+  "reconstruction_preset": "v3",
+  "models": [
+    {
+      "file": "family_01.stl",
+      "sha256": "dd723f17a9785eff1a12ce60458836373eb5229a22ff35b83ded58cea48b65b3",
+      "triangles": 15344,
+      "volume_mm3": 4064.274179284283,
+      "dot_count": 5,
+      "mesh_validation_passed": true,
+      "physical_validation": true
+    },
+    {
+      "file": "family_02.stl",
+      "sha256": "22752e9b2d201a62c871ebc051866e579cc3eb4d4f86a130dc147ecd94128619",
+      "triangles": 16082,
+      "volume_mm3": 4181.032926832837,
+      "dot_count": 5,
+      "mesh_validation_passed": true,
+      "physical_validation": true
+    },
+    {
+      "file": "family_03.stl",
+      "sha256": "97139a1d4ea8e6bf21b51c023fb79857b50e8c0abff8a44d014ce2470a08c4a5",
+      "triangles": 13754,
+      "volume_mm3": 3766.304822573266,
+      "dot_count": 5,
+      "mesh_validation_passed": true,
+      "physical_validation": true
+    },
+    {
+      "file": "family_04.stl",
+      "sha256": "ccb9ed7700bcc03bf384cf4f8c569af307362ebf4d537efbf5272175cee431a6",
+      "triangles": 16948,
+      "volume_mm3": 4317.2138727487845,
+      "dot_count": 5,
+      "mesh_validation_passed": true,
+      "physical_validation": true
+    },
+    {
+      "file": "family_05.stl",
+      "sha256": "281de0f077b4ef318793d8b199922113c3552daacdb313b6afc7c2f47539ae91",
+      "triangles": 14368,
+      "volume_mm3": 5547.627050189909,
+      "dot_count": 5,
+      "mesh_validation_passed": true,
+      "physical_validation": true
+    },
+    {
+      "file": "family_06.stl",
+      "sha256": "fe0b6fdae714154e04bfb5cd4debe05505a6219e802fc83c3cfb65cff579246b",
+      "triangles": 26270,
+      "volume_mm3": 4293.264573697188,
+      "dot_count": 5,
+      "mesh_validation_passed": true,
+      "physical_validation": true
+    }
+  ]
+}

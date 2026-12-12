@@ -1,0 +1,14 @@
+{
+  "v1": {
+    "description": "Foundational reconstruction: uncompensated dots, unreinforced grips, solid reading head. Not a recovered historical version.",
+    "parameters": {"finishing_compensation": 0, "reinforcement": 0, "efficient": false, "edge_radius": 0.6}
+  },
+  "v2": {
+    "description": "Tactile and structural reconstruction: compensated relief, reinforced grips, rounded contours, solid reading head. Not a recovered historical version.",
+    "parameters": {"efficient": false}
+  },
+  "v3": {
+    "description": "Current reconstruction: compensated relief, reinforced grips, rounded contours, underside material-saving cavity. Not an experimentally validated original prototype.",
+    "parameters": {}
+  }
+}

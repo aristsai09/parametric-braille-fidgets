@@ -1,0 +1,27 @@
+// Reconstructed geometries; dimensions are millimeters.
+family = 1;
+cells = [[1]];
+width = 38;
+length = 64;
+thickness = 5;
+head_depth = 16;
+grip = 3;
+reinforcement = 0.6;
+wall = 1.6;
+minimum_feature = 1.2;
+edge_radius = 1.0;
+efficient = true;
+dot_spacing_x = 2.50;
+dot_spacing_y = 2.50;
+cell_pitch = 6.5;
+dot_diameter = 1.5;
+relief_settings = [0.5, 0.65, 0.8];
+relief_index = 1;
+finishing_compensation = 0.15;
+dot_curvature = 0.65;
+character_rotation = 0;
+guard_clearance = 2.5;
+guard_height = 0.3;
+orientation = "face_up";
+resolution = 48;
+$fn = resolution;
